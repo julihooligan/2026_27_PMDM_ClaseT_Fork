@@ -24,3 +24,6 @@ dependencyResolutionManagement {
 
 rootProject.name = "ProyectoClaseT"
 include(":contenedores")
+include(":botones")
+include(":formulario")
+include(":contador")
